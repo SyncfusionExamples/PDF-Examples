@@ -1,0 +1,11 @@
+﻿@{
+    ViewData["Title"] = "SvgToPdfConversion";
+}
+
+<div class="conversion-page">
+    <h3>SVG-PDF Conversions</h3>
+    <button type="button" class="btn btn-primary conversion-button" id="convertSvgButton"
+            onclick="window.location.href='@Url.Action("SvgToPdfConverter", "Home")'">
+        SVG to PDF
+    </button>
+</div>

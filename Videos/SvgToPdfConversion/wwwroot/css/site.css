@@ -1,0 +1,66 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+.conversion-page {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 12px 50px;
+  text-align: left;
+}
+
+.conversion-page h3 {
+  margin: 0 0 16px;
+  color: #1f2d3d;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0.2px;
+}
+
+.conversion-button {
+  width: 350px;
+  max-width: 100%;
+  min-height: 48px;
+  border: 1.5px solid #9aa1a8;
+  border-radius: 0;
+  background: #ffffff;
+  color: #1f2d3d;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.conversion-button:hover {
+  background: #f5f6f7;
+  border-color: #7e8790;
+}
