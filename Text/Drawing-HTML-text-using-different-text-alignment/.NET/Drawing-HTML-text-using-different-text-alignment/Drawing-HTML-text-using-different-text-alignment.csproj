@@ -5,6 +5,6 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Syncfusion.Pdf.Net.Core" Version="*" />
+    <PackageReference Include="Syncfusion.Pdf.NET" Version="*" />
   </ItemGroup>
 </Project>
