@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12328.396 insiders
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Add-Image-watermark-in-image", "Add-Image-watermark-in-image\Add-Image-watermark-in-image.csproj", "{3534431C-3E25-F247-6D12-D6A101F5640E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3534431C-3E25-F247-6D12-D6A101F5640E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3534431C-3E25-F247-6D12-D6A101F5640E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3534431C-3E25-F247-6D12-D6A101F5640E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3534431C-3E25-F247-6D12-D6A101F5640E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {209C8314-A03B-4F66-A1FC-6DCF292B9B81}
+	EndGlobalSection
+EndGlobal
